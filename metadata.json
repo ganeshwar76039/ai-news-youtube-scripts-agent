@@ -1,0 +1,6 @@
+{
+  "name": "AI News to YouTube Script Agent",
+  "description": "Find recent AI and technology news and turn a selected story into a source-backed YouTube video script draft with review flags.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
